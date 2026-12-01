@@ -1,0 +1,43 @@
+[project]
+name = "prism-windows-mcp"
+version = "0.1.0"
+description = "Local MCP integration for native GraphPad Prism 11.2 tables, statistics, graphs, layouts and exports on Windows"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Prism Windows MCP contributors" }]
+keywords = ["mcp", "graphpad", "prism", "statistics", "windows", "automation", "scientific-figures"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+]
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "mcp==2.1.1",
+    "pydantic==2.12.5",
+    "psutil>=6.1",
+    "pywin32>=306",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3"]
+
+[project.scripts]
+prism-windows-mcp = "prism_windows_mcp.server:main"
+prism-windows = "prism_windows_mcp.cli:main"
+
+[build-system]
+requires = ["hatchling==1.29.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/prism_windows_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

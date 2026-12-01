@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-12-01",
+  "root": "docs/evidence",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1661,
+      "sha256": "1c55b814c39372209c304bbe52b6fd0949fbd0e57ab46bc711d91165a8cf3d44"
+    },
+    {
+      "path": "craft-anything/prism-overview.err.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "craft-anything/prism-overview.md",
+      "bytes": 11160,
+      "sha256": "63ceb55cbebf274e72969acceb36a44044b2d097e5ed41c47ed3f994a1aba1f8"
+    },
+    {
+      "path": "craft-anything/prism-report.md",
+      "bytes": 1110,
+      "sha256": "06fc7088c012481fb8d680c63d2d5551cc2129465cc426eb41bcbc9415c43d65"
+    },
+    {
+      "path": "craft-anything/prism-triage.err.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "craft-anything/prism-triage.md",
+      "bytes": 5092,
+      "sha256": "76480fef91271b19a98833e11021a6da81b300224bfab2cd097e902805504ac9"
+    },
+    {
+      "path": "craft-anything/uilib-assembly.err.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "craft-anything/uilib-assembly.md",
+      "bytes": 18690,
+      "sha256": "d92acb6907d98996cf995e77d626aef5b8b716c5115269c6c7c82b1f3b60041e"
+    },
+    {
+      "path": "rea/install-desktop-application.json",
+      "bytes": 10648,
+      "sha256": "457bc8a56292fd49855fa276ad7f39873bb914245950198eeb6687516b8a8735"
+    },
+    {
+      "path": "rea/install-evidence.json",
+      "bytes": 170518,
+      "sha256": "d63f0261913c88dd758f7e4fd45af2f2887563bbe2db59b8cdb40b779f61f87e"
+    },
+    {
+      "path": "rea/prism-inspect-artifact.json",
+      "bytes": 19120,
+      "sha256": "0b5812bd5a28516f44141d47ddd59c5cfad92e2e90ce51b16186b19e2cb62133"
+    },
+    {
+      "path": "rea/prism-pe-imports.json",
+      "bytes": 729694,
+      "sha256": "57a9a30ab43fcc0c0e49fd895196b8e46d7513b0beca7644c84a59dda275ddcf"
+    },
+    {
+      "path": "rea/prism-pe-resources.json",
+      "bytes": 4494914,
+      "sha256": "878d2a0c2048efef00e89b0bdd4b6cefc882c7a18075cafff7580481bc3d4b61"
+    },
+    {
+      "path": "rea/uilib-managed-artifact.json",
+      "bytes": 13050,
+      "sha256": "bc2713368ac5c0680d93293c4c4792b68b3538e23770f28347fd272c26154ecf"
+    },
+    {
+      "path": "rea/uilib-managed-members.json",
+      "bytes": 14368,
+      "sha256": "f17d56d7a34b8b1bf021481698e94ceae62bafa3112b9974ce76d076c1eaf11d"
+    },
+    {
+      "path": "rea/uilib-members-evidence.json",
+      "bytes": 9120942,
+      "sha256": "5e50b708d63a58c03cb349a4b678fa8f736db30cee1498f44b32a87cc53f2b9a"
+    }
+  ]
+}

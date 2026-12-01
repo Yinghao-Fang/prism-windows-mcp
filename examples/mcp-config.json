@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "prism-windows": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "D:\\skill大全\\MCP\\prism-windows-mcp",
+        "run",
+        "prism-windows-mcp"
+      ]
+    }
+  }
+}
