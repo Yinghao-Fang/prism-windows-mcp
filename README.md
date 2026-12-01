@@ -160,7 +160,7 @@ Live acceptance against GraphPad Prism **11.2.0 (346)** at `D:\Prism\prism.exe`:
 
 Offline test suite: `uv run pytest` (11 passed, 1 live test skipped). The live acceptance test runs only with `PRISM_MCP_LIVE=1`.
 
-![Example native Prism layout exported through the MCP](docs/images/export-example.png)
+<img src="docs/images/export-example.png" width="520" alt="Example native Prism layout exported through the MCP">
 
 *Synthetic two-group data: one native Prism layout exported as PNG by `prism_export`. The graph, the statistics and the layout were produced and rendered by Prism; the server only supplied observations and verified the result.*
 
