@@ -34,7 +34,7 @@ The native contract is accepted on **11.2.0 build 346** and the server refuses o
 ## Install and connect
 
 ```powershell
-cd D:\skill大全\MCP\prism-windows-mcp
+cd C:\Tools\prism-windows-mcp
 uv sync
 uv run prism-windows capabilities
 ```
@@ -46,7 +46,7 @@ Configure the client to launch the installed server. With `uv`:
   "mcpServers": {
     "prism-windows": {
       "command": "uv",
-      "args": ["--directory", "D:\\skill大全\\MCP\\prism-windows-mcp", "run", "prism-windows-mcp"]
+      "args": ["--directory", "C:\\Tools\\prism-windows-mcp", "run", "prism-windows-mcp"]
     }
   }
 }
@@ -58,7 +58,7 @@ Or launch the project launcher directly:
 {
   "mcpServers": {
     "prism-windows": {
-      "command": "D:\\skill大全\\MCP\\prism-windows-mcp\\bin\\prism-windows-mcp.cmd"
+      "command": "C:\\Tools\\prism-windows-mcp\\bin\\prism-windows-mcp.cmd"
     }
   }
 }
